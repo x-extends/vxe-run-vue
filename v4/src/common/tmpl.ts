@@ -10,4 +10,30 @@ import Demo1 from './Demo1.vue'
 VxeUI.setConfig({
   // ... 
 })
+
+VxeUI.setConfig({
+  // 全局权限码控制方法
+  permissionMethod ({ code }) {
+    if (userRouteMaps[code]) {
+      return {
+        // 是否可视
+        visible: true,
+        // 是否禁用
+        disabled: false
+      }
+    }
+    if (userBtnMaps[code]) {
+      return {
+        // 是否可视
+        visible: true,
+        // 是否禁用
+        disabled: true
+      }
+    }
+    return {
+      visible: false,
+      disabled: false
+    }
+  }
+})
 </script>`
