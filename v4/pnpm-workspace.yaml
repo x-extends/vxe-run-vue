@@ -2,3 +2,5 @@ allowBuilds:
   '@parcel/watcher': true
   core-js: true
   esbuild: true
+minimumReleaseAgeExclude:
+  - vxe-pc-ui@4.21.34
